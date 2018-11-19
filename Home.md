@@ -1,4 +1,9 @@
-# Joylogics Wiki Home!
+# Joylogics Team Wiki
+
+## Members
+
+# [[ Shinichi-Urano ]]
+
 
 ## Getting Started
 
