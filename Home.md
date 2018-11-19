@@ -2,4 +2,4 @@
 
 ## Getting Started
 
-For Catalogics Project board and how to use: 
+For Catalogics Project board and how to see: [[ Project-Board ]]
